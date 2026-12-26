@@ -1,0 +1,8 @@
+<hl>All posts</hl>
+{% for post in posts %}
+    <hl>{{ post.title }}</hl>
+    <p>{{ post.content }}</p>
+    <p>{{ post.created_at }}</p>
+{% empty %}
+    <p>No posts available.</p>
+{% endfor %}
